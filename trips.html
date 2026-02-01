@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мои путешествия</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Мои путешествия</h2>
+<button id="logout-btn">Выйти</button>
+<button onclick="window.location.href='add-trip.html'">Добавить путешествие</button>
+
+<div id="trips-list">
+  <!-- Здесь будут отображаться путешествия -->
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="trips.js"></script>
+<script type="module" src="auth.js"></script>
+
+</body>
+</html>

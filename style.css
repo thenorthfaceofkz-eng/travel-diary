@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 8px;
+  margin: 4px 0;
+}
+
+.trip-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 1px 1px 5px #aaa;
+}
+
+img {
+  display: block;
+  margin-top: 5px;
+  border-radius: 4px;
+}
